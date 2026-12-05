@@ -1,0 +1,68 @@
+U ovom fajlu se nalaze primeri JSON formata svih entiteta radi lakseg testiranja.
+
+Adresa:
+{
+    "id": 3,
+    "grad": "nmsg",
+    "ulica": "mozda",
+    "stan": 5,
+    "postanskiBr": 5
+}
+
+Kupac:
+{
+        "id": 10,
+        "username": "mika",
+        "password": "abvgd",
+        "ime": "Milos",
+        "prezime": "Milosevic",
+        "email": "mms@gmail.com",
+        "telefon": "068687749",
+        "adresa": {},
+        "narudzbina": []
+}
+
+Proizvod:
+{
+        "id": 1,
+        "naziv": "Huawei",
+        "cena": 300,
+        "naStanju": 3,
+        "model": null,
+        "boja": null,
+        "dijagonalaEkrana": null,
+        "rezolucija": null,
+        "cpu": null,
+        "gpu": null,
+        "ram": 0,
+        "rom": 0,
+        "kameraPrednja": 0,
+        "kameraZadnja": 0,
+        "baterija": 0
+}
+
+Narudzbina:
+{
+    "id": 1,
+    "status": null,
+    "datum": null,
+    "nacinPlacanja": "GOTOVINA",
+    "statusPlacanja": null,
+    "kupac": {
+        "id": 1,
+        "username": "patrik",
+        "password": "da",
+        "ime": "Petar",
+        "prezime": "Petrovic",
+        "email": "ppt@gmail.com",
+        "telefon": 65481,
+        "adresa": {
+            "id": 3,
+            "grad": "nmsg",
+            "ulica": "mozda",
+            "stan": 5,
+            "postanskiBr": 5
+        },
+        "narudzbina": []
+    }
+}
